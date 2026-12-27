@@ -36,7 +36,22 @@ npm run build
 
 Tests use PGlite (an embedded PostgreSQL engine), an in-process MQTT broker, ephemeral localhost ports, the actual HTTP/WebSocket server and the actual simulator. They do not require Docker, external credentials or physical hardware. Tests cover replay protection, authorisation, immutable tariff snapshots, meter validation, atomic rollback and settlement limits. A Docker/PostgreSQL smoke run is still required in an environment with Docker.
 
+The backend and charger simulator use paired `module: Node16` / `moduleResolution: Node16` TypeScript settings, with an explicit `rootDir: src`. This uses modern Node package resolution and retains CommonJS output under their current package configuration; it does not change the project's Node.js runtime requirement above. The explicit source root keeps build entry points directly under `dist/` (for example, `dist/main.js` and `dist/station.js`), rather than `dist/src/`. The legacy `Node`/`node10` resolver is deprecated in newer TypeScript versions. See the [TypeScript module-resolution reference](https://www.typescriptlang.org/tsconfig/moduleResolution.html). Use the workspace TypeScript version in your editor to match command-line checks; these fixes do not suppress compiler diagnostics with `ignoreDeprecations`.
+
 Stop infrastructure with `docker compose down`. Database data persists in a volume; `docker compose down -v` deletes that local data.
+
+### Editor TypeScript diagnostics
+
+The repository's `.vscode/settings.json` points VS Code-compatible editors to `node_modules/typescript/lib` and enables the prompt to use that workspace SDK. Open the repository root as the workspace and run `npm ci` before selecting it. The editor may still require an explicit selection; see [VS Code's TypeScript version guidance](https://code.visualstudio.com/docs/typescript/typescript-transpiling#_using-newer-typescript-versions).
+
+If an editor still reports that `rootDir` is missing even though the saved backend/simulator config contains `"rootDir": "src"`:
+
+1. Save or compare any unsaved editor buffer with the file on disk; avoid discarding local edits.
+2. Open a `.ts` source file, run **TypeScript: Select TypeScript Version**, and select **Use Workspace Version**.
+3. Run **TypeScript: Restart TS Server**. If the diagnostic remains, run **Developer: Reload Window** after saving your work.
+4. Check the diagnostic's full file path and source in Problems. A second checkout, duplicate language extension or different compiler may report a different project. Compare with `npm run typecheck -w @ev/backend` and `npx tsc --showConfig -p backend/ocpp-gateway/tsconfig.json` before changing compiler options again.
+
+Successful command-line checks verify the saved project configuration; they do not prove that an existing editor diagnostic has cleared.
 
 ## Structure
 

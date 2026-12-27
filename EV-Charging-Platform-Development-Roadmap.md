@@ -22,6 +22,7 @@ How and what steps do i need to follow to achieve this kind of application/
 Notes from me:
 Select charger → check tariff → plug in → authorise payment → start → monitor → stop → receipt.
 
+# Initial Design
 
 # EV Public Charging Platform – UK & EU Development Roadmap
 

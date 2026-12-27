@@ -13,6 +13,10 @@
 
 The original roadmap is unchanged. This index records delivered behaviour and outstanding work; it does not change requirements or certify the snapshot SVGs as a complete current implementation diagram.
 
+Tooling maintenance: the backend and simulator TypeScript configurations now use paired Node16 module/resolution settings instead of the deprecated Node/node10 resolver, and explicitly set `rootDir: src` to preserve the expected `dist/` entry-point layout. This changes compiler configuration only; customer journeys, component boundaries and roadmap requirements are unchanged, so no flow arrows are changed for these fixes. See [development setup](../README.md#run-locally).
+
+Editor tooling also includes a workspace TypeScript SDK path/prompt and [diagnostic recovery instructions](../README.md#editor-typescript-diagnostics). These settings do not change the application or the flows shown here.
+
 # EV charging user flows
 
 Two standalone SVGs connect the user journey to the components in [the development roadmap](../EV-Charging-Platform-Development-Roadmap.md). Both files contain selectable text, numbered steps, labelled component cards and directional arrows. They use no external fonts, images, JavaScript or network resources. Open an SVG in a browser or vector editor and zoom to inspect it; these are deliberately large diagrams so component names stay readable.
