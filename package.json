@@ -1,0 +1,32 @@
+{
+  "name": "ev-charge-platform",
+  "private": true,
+  "workspaces": [
+    "backend/ocpp-gateway",
+    "frontend/admin-portal",
+    "simulators/ocpp-charger",
+    "e2e"
+  ],
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "dev:backend": "npm run dev -w @ev/backend",
+    "dev:web": "npm run dev -w @ev/admin",
+    "simulate": "npm run start -w @ev/simulator",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test -w @ev/backend",
+    "format": "prettier --write \"backend/**/*.{ts,json}\" \"frontend/**/*.{ts,tsx,css,json}\" \"simulators/**/*.{ts,json}\" \"docs/**/*.md\" README.md package.json compose.yaml .github/workflows/ci.yml \"e2e/**/*.{cjs,json,md}\"",
+    "format:check": "prettier --check \"backend/**/*.{ts,json}\" \"frontend/**/*.{ts,tsx,css,json}\" \"simulators/**/*.{ts,json}\" \"docs/**/*.md\" README.md package.json compose.yaml .github/workflows/ci.yml \"e2e/**/*.{cjs,json,md}\"",
+    "test:e2e": "node e2e/scripts/run.cjs",
+    "test:e2e:headed": "node e2e/scripts/run.cjs --headed",
+    "test:e2e:api": "node e2e/scripts/run.cjs --api",
+    "test:e2e:list": "npm run list -w @ev/e2e",
+    "simulate:interactive": "npm run interactive -w @ev/simulator",
+    "dev:preview": "npm run build -w @ev/backend && npm run build -w @ev/simulator && node scripts/preview.cjs"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

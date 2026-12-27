@@ -1,0 +1,19 @@
+{
+  "name": "@ev/e2e",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "cucumber-js --profile headed",
+    "test:api": "cucumber-js --profile api",
+    "list": "cucumber-js --dry-run"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.3.0",
+    "@electric-sql/pglite": "^0.3.0",
+    "@playwright/test": "^1.50.0",
+    "aedes": "~1.1.1",
+    "mqtt": "^5.10.0",
+    "ws": "^8.18.0"
+  }
+}

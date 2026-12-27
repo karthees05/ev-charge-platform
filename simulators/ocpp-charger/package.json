@@ -1,0 +1,22 @@
+{
+  "name": "@ev/simulator",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "start": "node --env-file=../../.env --import tsx src/main.ts",
+    "typecheck": "tsc --noEmit",
+    "interactive": "node --env-file=../../.env --import tsx src/interactive.ts",
+    "build": "tsc --outDir dist"
+  },
+  "dependencies": {
+    "mqtt": "^5.10.0",
+    "ws": "^8.18.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.0"
+  }
+}

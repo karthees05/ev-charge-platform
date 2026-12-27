@@ -1,0 +1,472 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="5138" viewBox="0 0 1920 5138" role="img" aria-labelledby="diagram-title diagram-description">
+<title id="diagram-title">Simulation / current working flow</title>
+<desc id="diagram-description">Current implementation: a Node.js virtual station calls a NestJS backend over HTTP and OCPP 1.6J WebSocket, publishes MQTT diagnostics and completes a simulated paid transaction. A read-only Next.js dashboard polls through its server proxy. Panels distinguish native Docker configuration, embedded local preview and isolated Cucumber/Playwright E2E runs from unimplemented roadmap components.</desc>
+<defs><marker id="arrow-247950" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#247950"/></marker><marker id="arrow-316bb5" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#316bb5"/></marker><marker id="arrow-a66a19" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#a66a19"/></marker><marker id="arrow-b44f45" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#b44f45"/></marker><marker id="arrow-7960a4" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#7960a4"/></marker></defs>
+<rect width="1920" height="5138" fill="#f6f8f5"/>
+<g font-family="Arial, Helvetica, sans-serif"><rect x="64" y="1018.04" width="552" height="1555.7199999999998" rx="20" fill="#247950" fill-opacity=".035" stroke="#247950" stroke-opacity=".15"/><rect x="680" y="1018.04" width="552" height="1555.7199999999998" rx="20" fill="#247950" fill-opacity=".035" stroke="#247950" stroke-opacity=".15"/><rect x="1296" y="1018.04" width="552" height="1555.7199999999998" rx="20" fill="#316bb5" fill-opacity=".035" stroke="#316bb5" stroke-opacity=".15"/><path d="M64 5058.0 H1856" stroke="#d5e0d7"/><polyline points="403.2,422 427.2,422" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="403.2,422 427.2,422" fill="none" stroke="#247950" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-247950)"/><polyline points="766.4,422 790.4,422" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="766.4,422 790.4,422" fill="none" stroke="#247950" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-247950)"/><polyline points="1129.6,422 1153.6,422" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="1129.6,422 1153.6,422" fill="none" stroke="#247950" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-247950)"/><polyline points="1492.8,422 1516.8,422" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="1492.8,422 1516.8,422" fill="none" stroke="#247950" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-247950)"/><polyline points="1686.3999999999999,576.24 1686.3999999999999,635.8 233.6,635.8 233.6,665.8" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="1686.3999999999999,576.24 1686.3999999999999,635.8 233.6,635.8 233.6,665.8" fill="none" stroke="#247950" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-247950)"/><polyline points="403.2,725.8 427.2,725.8" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="403.2,725.8 427.2,725.8" fill="none" stroke="#247950" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-247950)"/><polyline points="766.4,725.8 790.4,725.8" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="766.4,725.8 790.4,725.8" fill="none" stroke="#247950" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-247950)"/><polyline points="1129.6,725.8 1153.6,725.8" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="1129.6,725.8 1153.6,725.8" fill="none" stroke="#247950" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-247950)"/><polyline points="1492.8,725.8 1516.8,725.8" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="1492.8,725.8 1516.8,725.8" fill="none" stroke="#247950" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-247950)"/><polyline points="592,1431.84 642,1431.84 642,1170.04 704,1170.04" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="592,1431.84 642,1431.84 642,1170.04 704,1170.04" fill="none" stroke="#247950" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-247950)"/><polyline points="592,1668.08 658,1668.08 658,1508.52 704,1508.52" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="592,1668.08 658,1668.08 658,1508.52 704,1508.52" fill="none" stroke="#247950" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-247950)"/><polyline points="592,1955.44 642,1955.44 642,1923.6799999999998 704,1923.6799999999998" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="592,1955.44 642,1955.44 642,1923.6799999999998 704,1923.6799999999998" fill="none" stroke="#316bb5" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-316bb5)"/><polyline points="1572.0,1406.52 1572.0,1428.52" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="1572.0,1406.52 1572.0,1428.52" fill="none" stroke="#316bb5" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-316bb5)"/><polyline points="1320,1508.52 1268,1508.52 1268,1210.04 1208,1210.04" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="1320,1508.52 1268,1508.52 1268,1210.04 1208,1210.04" fill="none" stroke="#316bb5" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-316bb5)"/><polyline points="704,1528.52 672,1528.52 672,2246.6 704,2246.6" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="704,1528.52 672,1528.52 672,2246.6 704,2246.6" fill="none" stroke="#247950" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-247950)"/><polyline points="1208,1943.6799999999998 1250,1943.6799999999998 1250,2246.6 1208,2246.6" fill="none" stroke="#f6f8f5" stroke-width="9" stroke-linejoin="round"/><polyline points="1208,1943.6799999999998 1250,1943.6799999999998 1250,2246.6 1208,2246.6" fill="none" stroke="#316bb5" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-316bb5)"/><text x="64" y="63" font-size="15" fill="#247950" font-weight="700" text-anchor="start" letter-spacing="2">CURRENT / EV CHARGING PLATFORM</text><text x="64" y="128" font-size="48" fill="#18382e" font-weight="600" text-anchor="start" letter-spacing="0">Simulation / current working flow</text><text x="64" y="169" font-size="20" fill="#61756c" font-weight="400" text-anchor="start" letter-spacing="0">One virtual EVSE-001 • Connector 1 • Actual HTTP, OCPP and MQTT interfaces • Simulated money and energy</text><rect x="1510" y="40" width="346" height="38" rx="19" fill="#316bb5" fill-opacity=".08" stroke="#316bb5" stroke-opacity=".25"/><text x="1683.0" y="65" font-size="14" fill="#316bb5" font-weight="700" text-anchor="middle" letter-spacing="1">IMPLEMENTED PILOT SUBSET</text><text x="64" y="215" font-size="13" fill="#61756c" font-weight="700" text-anchor="start" letter-spacing="1">READING KEY</text><text x="210" y="215" font-size="17" fill="#61756c" font-weight="400" text-anchor="start" letter-spacing="0">Green: implemented     Blue: observation / diagnostics     Amber: supplied configuration or limit     Dashed: roadmap-only / absent</text><text x="64" y="244" font-size="16" fill="#61756c" font-weight="400" text-anchor="start" letter-spacing="0">Red: refusal / failure     Purple: test evidence     Numbered steps are scripted; dashboard updates are periodic HTTP reads.</text><text x="64" y="298" font-size="15" fill="#247950" font-weight="700" text-anchor="start" letter-spacing="1">01</text><text x="117" y="299" font-size="30" fill="#18382e" font-weight="600" text-anchor="start" letter-spacing="0">What runs when you start the simulator</text><text x="117" y="331" font-size="18" fill="#61756c" font-weight="400" text-anchor="start" letter-spacing="0">The simulator acts as the station and test driver. There is no physical energy delivery, payment checkout or browser start/stop control.</text><g id="step-1" data-card="true" data-x="64.0" data-y="362" data-w="339.2" data-h="188.68">
+<title>Connect &amp; boot</title>
+<rect x="64.0" y="362" width="339.2" height="188.68" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="65.0" y="377" width="4" height="158.68" rx="2" fill="#247950"/>
+<text x="88.0" y="399" font-size="23" fill="#18382e" font-weight="600">Connect &amp; boot</text>
+<text x="88.0" y="434" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">STEP 01</text>
+<text x="88.0" y="457.0" font-size="18" fill="#61756c">Basic station credential +</text>
+<text x="88.0" y="482.56" font-size="18" fill="#61756c">ocpp1.6. BootNotification,</text>
+<text x="88.0" y="508.12" font-size="18" fill="#61756c">Heartbeat, Available status.</text>
+</g><g id="step-2" data-card="true" data-x="427.2" data-y="362" data-w="339.2" data-h="239.8">
+<title>Create demo hold</title>
+<rect x="427.2" y="362" width="339.2" height="239.8" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="428.2" y="377" width="4" height="209.8" rx="2" fill="#247950"/>
+<text x="451.2" y="399" font-size="23" fill="#18382e" font-weight="600">Create demo hold</text>
+<text x="451.2" y="434" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">STEP 02</text>
+<text x="451.2" y="457.0" font-size="18" fill="#61756c">POST</text>
+<text x="451.2" y="482.56" font-size="18" fill="#61756c">/api/demo/authorisations</text>
+<text x="451.2" y="508.12" font-size="18" fill="#61756c">with API key and</text>
+<text x="451.2" y="533.68" font-size="18" fill="#61756c">Idempotency-Key. Request:</text>
+<text x="451.2" y="559.24" font-size="18" fill="#61756c">2000 pence.</text>
+</g><g id="step-3" data-card="true" data-x="790.4" data-y="362" data-w="339.2" data-h="214.24">
+<title>Validate token</title>
+<rect x="790.4" y="362" width="339.2" height="214.24" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="791.4" y="377" width="4" height="184.24" rx="2" fill="#247950"/>
+<text x="814.4" y="399" font-size="23" fill="#18382e" font-weight="600">Validate token</text>
+<text x="814.4" y="434" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">STEP 03</text>
+<text x="814.4" y="457.0" font-size="18" fill="#61756c">OCPP Authorize checks the</text>
+<text x="814.4" y="482.56" font-size="18" fill="#61756c">issued idTag and the</text>
+<text x="814.4" y="508.12" font-size="18" fill="#61756c">unexpired simulated</text>
+<text x="814.4" y="533.68" font-size="18" fill="#61756c">authorisation.</text>
+</g><g id="step-4" data-card="true" data-x="1153.6" data-y="362" data-w="339.2" data-h="214.24">
+<title>Start transaction</title>
+<rect x="1153.6" y="362" width="339.2" height="214.24" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="1154.6" y="377" width="4" height="184.24" rx="2" fill="#247950"/>
+<text x="1177.6" y="399" font-size="23" fill="#18382e" font-weight="600">Start transaction</text>
+<text x="1177.6" y="434" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">STEP 04</text>
+<text x="1177.6" y="457.0" font-size="18" fill="#61756c">StartTransaction: connector</text>
+<text x="1177.6" y="482.56" font-size="18" fill="#61756c">1, token, timestamp and</text>
+<text x="1177.6" y="508.12" font-size="18" fill="#61756c">meterStart 100000 Wh. CSMS</text>
+<text x="1177.6" y="533.68" font-size="18" fill="#61756c">returns ID.</text>
+</g><g id="step-5" data-card="true" data-x="1516.8" data-y="362" data-w="339.2" data-h="214.24">
+<title>Send MeterValues</title>
+<rect x="1516.8" y="362" width="339.2" height="214.24" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="1517.8" y="377" width="4" height="184.24" rx="2" fill="#247950"/>
+<text x="1540.8" y="399" font-size="23" fill="#18382e" font-weight="600">Send MeterValues</text>
+<text x="1540.8" y="434" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">STEP 05</text>
+<text x="1540.8" y="457.0" font-size="18" fill="#61756c">Each 2s step: 100500 →</text>
+<text x="1540.8" y="482.56" font-size="18" fill="#61756c">101000 → 101500 Wh,</text>
+<text x="1540.8" y="508.12" font-size="18" fill="#61756c">interleaved with diagnostics</text>
+<text x="1540.8" y="533.68" font-size="18" fill="#61756c">(06).</text>
+</g><g id="step-6" data-card="true" data-x="64.0" data-y="665.8" data-w="339.2" data-h="188.68">
+<title>Publish diagnostics</title>
+<rect x="64.0" y="665.8" width="339.2" height="188.68" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="65.0" y="680.8" width="4" height="158.68" rx="2" fill="#247950"/>
+<text x="88.0" y="702.8" font-size="23" fill="#18382e" font-weight="600">Publish diagnostics</text>
+<text x="88.0" y="737.8" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">STEP 06</text>
+<text x="88.0" y="760.8" font-size="18" fill="#61756c">MQTT QoS 1: power, energy,</text>
+<text x="88.0" y="786.3599999999999" font-size="18" fill="#61756c">temperature and firmware.</text>
+<text x="88.0" y="811.92" font-size="18" fill="#61756c">Repeat 05–06 three times.</text>
+</g><g id="step-7" data-card="true" data-x="427.2" data-y="665.8" data-w="339.2" data-h="214.24">
+<title>Stop &amp; replay</title>
+<rect x="427.2" y="665.8" width="339.2" height="214.24" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="428.2" y="680.8" width="4" height="184.24" rx="2" fill="#247950"/>
+<text x="451.2" y="702.8" font-size="23" fill="#18382e" font-weight="600">Stop &amp; replay</text>
+<text x="451.2" y="737.8" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">STEP 07</text>
+<text x="451.2" y="760.8" font-size="18" fill="#61756c">StopTransaction ends at</text>
+<text x="451.2" y="786.3599999999999" font-size="18" fill="#61756c">101500 Wh. Repeat the exact</text>
+<text x="451.2" y="811.92" font-size="18" fill="#61756c">stop message ID to test safe</text>
+<text x="451.2" y="837.4799999999999" font-size="18" fill="#61756c">replay.</text>
+</g><g id="step-8" data-card="true" data-x="790.4" data-y="665.8" data-w="339.2" data-h="188.68">
+<title>Record demo capture</title>
+<rect x="790.4" y="665.8" width="339.2" height="188.68" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="791.4" y="680.8" width="4" height="158.68" rx="2" fill="#247950"/>
+<text x="814.4" y="702.8" font-size="23" fill="#18382e" font-weight="600">Record demo capture</text>
+<text x="814.4" y="737.8" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">STEP 08</text>
+<text x="814.4" y="760.8" font-size="18" fill="#61756c">1500 Wh × 45p/kWh → 68p,</text>
+<text x="814.4" y="786.3599999999999" font-size="18" fill="#61756c">rounded half-up. Capture is</text>
+<text x="814.4" y="811.92" font-size="18" fill="#61756c">a database state change.</text>
+</g><g id="step-9" data-card="true" data-x="1153.6" data-y="665.8" data-w="339.2" data-h="214.24">
+<title>Restore availability</title>
+<rect x="1153.6" y="665.8" width="339.2" height="214.24" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="1154.6" y="680.8" width="4" height="184.24" rx="2" fill="#247950"/>
+<text x="1177.6" y="702.8" font-size="23" fill="#18382e" font-weight="600">Restore availability</text>
+<text x="1177.6" y="737.8" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">STEP 09</text>
+<text x="1177.6" y="760.8" font-size="18" fill="#61756c">StatusNotification:</text>
+<text x="1177.6" y="786.3599999999999" font-size="18" fill="#61756c">Available; publish power 0,</text>
+<text x="1177.6" y="811.92" font-size="18" fill="#61756c">then disconnect. No physical</text>
+<text x="1177.6" y="837.4799999999999" font-size="18" fill="#61756c">safety control.</text>
+</g><g id="step-10" data-card="true" data-x="1516.8" data-y="665.8" data-w="339.2" data-h="188.68">
+<title>Observe the result</title>
+<rect x="1516.8" y="665.8" width="339.2" height="188.68" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="1517.8" y="680.8" width="4" height="158.68" rx="2" fill="#247950"/>
+<text x="1540.8" y="702.8" font-size="23" fill="#18382e" font-weight="600">Observe the result</text>
+<text x="1540.8" y="737.8" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">STEP 10</text>
+<text x="1540.8" y="760.8" font-size="18" fill="#61756c">Browser refreshes every five</text>
+<text x="1540.8" y="786.3599999999999" font-size="18" fill="#61756c">seconds: session, 1.50 kWh,</text>
+<text x="1540.8" y="811.92" font-size="18" fill="#61756c">£0.68 simulated revenue.</text>
+</g><text x="64" y="954.04" font-size="15" fill="#247950" font-weight="700" text-anchor="start" letter-spacing="1">02</text><text x="117" y="955.04" font-size="30" fill="#18382e" font-weight="600" text-anchor="start" letter-spacing="0">Running components &amp; their connections</text><text x="117" y="987.04" font-size="18" fill="#61756c" font-weight="400" text-anchor="start" letter-spacing="0">The two outbound station channels have different jobs. Only OCPP session/meter records feed billing.</text><g id="s-cli" data-card="true" data-x="88" data-y="1090.04" data-w="504" data-h="239.8">
+<title>Simulator / test driver</title>
+<rect x="88" y="1090.04" width="504" height="239.8" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="89" y="1105.04" width="4" height="209.8" rx="2" fill="#247950"/>
+<text x="112" y="1127.04" font-size="23" fill="#18382e" font-weight="600">Simulator / test driver</text>
+<text x="112" y="1162.04" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">SIMULATED DEVICE + DRIVER</text>
+<text x="112" y="1185.04" font-size="18" fill="#61756c">npm run simulate</text>
+<text x="112" y="1236.1599999999999" font-size="18" fill="#61756c">Node.js / TypeScript script in</text>
+<text x="112" y="1261.72" font-size="18" fill="#61756c">simulators/ocpp-charger. Virtual EVSE-001,</text>
+<text x="112" y="1287.28" font-size="18" fill="#61756c">connector 1; no EV, ESP32 or contactor.</text>
+</g><g id="s-ocpp-client" data-card="true" data-x="88" data-y="1351.84" data-w="504" data-h="214.24">
+<title>OCPP WebSocket client</title>
+<rect x="88" y="1351.84" width="504" height="214.24" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="89" y="1366.84" width="4" height="184.24" rx="2" fill="#247950"/>
+<text x="112" y="1388.84" font-size="23" fill="#18382e" font-weight="600">OCPP WebSocket client</text>
+<text x="112" y="1423.84" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">STATION → BACKEND</text>
+<text x="112" y="1446.84" font-size="18" fill="#61756c">ws://127.0.0.1:3001/ocpp/EVSE-001</text>
+<text x="112" y="1497.9599999999998" font-size="18" fill="#61756c">Basic credentials + ocpp1.6. Sends CALLs,</text>
+<text x="112" y="1523.52" font-size="18" fill="#61756c">correlates replies, repeats final stop.</text>
+</g><g id="s-http-client" data-card="true" data-x="88" data-y="1588.08" data-w="504" data-h="265.36">
+<title>Demo authorisation client</title>
+<rect x="88" y="1588.08" width="504" height="265.36" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="89" y="1603.08" width="4" height="235.36" rx="2" fill="#247950"/>
+<text x="112" y="1625.08" font-size="23" fill="#18382e" font-weight="600">Demo authorisation client</text>
+<text x="112" y="1660.08" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">HTTP / SIMULATED PAYMENT</text>
+<text x="112" y="1683.08" font-size="18" fill="#61756c">HTTP API key stays in the simulator</text>
+<text x="112" y="1708.6399999999999" font-size="18" fill="#61756c">environment. POST creates a hold and</text>
+<text x="112" y="1734.1999999999998" font-size="18" fill="#61756c">single-use token.</text>
+<text x="112" y="1785.32" font-size="18" fill="#61756c">This script replaces guest selection, real</text>
+<text x="112" y="1810.8799999999999" font-size="18" fill="#61756c">checkout and a real payment provider.</text>
+</g><g id="s-mqtt-client" data-card="true" data-x="88" data-y="1875.44" data-w="504" data-h="239.8">
+<title>MQTT device publisher</title>
+<rect x="88" y="1875.44" width="504" height="239.8" rx="14" fill="white" stroke="#316bb5" stroke-opacity=".32"/>
+<rect x="89" y="1890.44" width="4" height="209.8" rx="2" fill="#316bb5"/>
+<text x="112" y="1912.44" font-size="23" fill="#18382e" font-weight="600">MQTT device publisher</text>
+<text x="112" y="1947.44" font-size="12" fill="#316bb5" font-weight="700" letter-spacing="1">DIAGNOSTICS ONLY</text>
+<text x="112" y="1970.44" font-size="18" fill="#61756c">mqtt://127.0.0.1:1883</text>
+<text x="112" y="2021.56" font-size="18" fill="#61756c">evse/UK/EVSE-001/telemetry at QoS 1.</text>
+<text x="112" y="2047.1200000000001" font-size="18" fill="#61756c">Configures a retained offline Last Will on</text>
+<text x="112" y="2072.68" font-size="18" fill="#61756c">/status; backend consumes /telemetry only.</text>
+</g><g id="s-server" data-card="true" data-x="704" data-y="1090.04" data-w="504" data-h="316.48">
+<title>NestJS CSMS / OCPP adapter</title>
+<rect x="704" y="1090.04" width="504" height="316.48" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="705" y="1105.04" width="4" height="286.48" rx="2" fill="#247950"/>
+<text x="728" y="1127.04" font-size="23" fill="#18382e" font-weight="600">NestJS CSMS / OCPP adapter</text>
+<text x="728" y="1162.04" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">BACKEND / OCPP GATEWAY</text>
+<text x="728" y="1185.04" font-size="18" fill="#61756c">HTTP + WebSocket on 127.0.0.1:3001. Single</text>
+<text x="728" y="1210.6" font-size="18" fill="#61756c">configured station; duplicate live sockets</text>
+<text x="728" y="1236.1599999999999" font-size="18" fill="#61756c">refused.</text>
+<text x="728" y="1287.28" font-size="18" fill="#61756c">Seven incoming actions: BootNotification,</text>
+<text x="728" y="1312.84" font-size="18" fill="#61756c">Heartbeat, StatusNotification, Authorize,</text>
+<text x="728" y="1338.3999999999999" font-size="18" fill="#61756c">StartTransaction, MeterValues,</text>
+<text x="728" y="1363.96" font-size="18" fill="#61756c">StopTransaction.</text>
+</g><g id="s-domain" data-card="true" data-x="704" data-y="1428.52" data-w="504" data-h="393.15999999999997">
+<title>Session / tariff / payment domain</title>
+<rect x="704" y="1428.52" width="504" height="393.15999999999997" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="705" y="1443.52" width="4" height="363.15999999999997" rx="2" fill="#247950"/>
+<text x="728" y="1465.52" font-size="23" fill="#18382e" font-weight="600">Session / tariff / payment domain</text>
+<text x="728" y="1500.52" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">PLATFORM CLASS / MODULAR BACKEND</text>
+<text x="728" y="1523.52" font-size="18" fill="#61756c">One seeded tariff: pilot-ac, GBP 45p/kWh.</text>
+<text x="728" y="1549.08" font-size="18" fill="#61756c">Snapshot on authorisation, copied to</text>
+<text x="728" y="1574.6399999999999" font-size="18" fill="#61756c">session.</text>
+<text x="728" y="1625.76" font-size="18" fill="#61756c">One outstanding hold and one active</text>
+<text x="728" y="1651.32" font-size="18" fill="#61756c">connector session; station mutations use a</text>
+<text x="728" y="1676.8799999999999" font-size="18" fill="#61756c">transaction / row lock.</text>
+<text x="728" y="1728.0" font-size="18" fill="#61756c">Integer Wh + integer pence; BigInt half-up</text>
+<text x="728" y="1753.56" font-size="18" fill="#61756c">rounding. Holds, validation refusals and</text>
+<text x="728" y="1779.12" font-size="18" fill="#61756c">review states are simulation logic.</text>
+</g><g id="s-broker" data-card="true" data-x="704" data-y="1843.6799999999998" data-w="504" data-h="290.91999999999996">
+<title>MQTT broker → subscriber</title>
+<rect x="704" y="1843.6799999999998" width="504" height="290.91999999999996" rx="14" fill="white" stroke="#316bb5" stroke-opacity=".32"/>
+<rect x="705" y="1858.6799999999998" width="4" height="260.91999999999996" rx="2" fill="#316bb5"/>
+<text x="728" y="1880.6799999999998" font-size="23" fill="#18382e" font-weight="600">MQTT broker → subscriber</text>
+<text x="728" y="1915.6799999999998" font-size="12" fill="#316bb5" font-weight="700" letter-spacing="1">BROKER + TELEMETRY INGESTION</text>
+<text x="728" y="1938.6799999999998" font-size="18" fill="#61756c">Preview/E2E: Aedes broker. Docker</text>
+<text x="728" y="1964.2399999999998" font-size="18" fill="#61756c">configuration: Mosquitto.</text>
+<text x="728" y="2015.36" font-size="18" fill="#61756c">Backend validates shape and station</text>
+<text x="728" y="2040.9199999999998" font-size="18" fill="#61756c">identity, stores the latest telemetry and</text>
+<text x="728" y="2066.48" font-size="18" fill="#61756c">receive timestamp. No session or capture is</text>
+<text x="728" y="2092.04" font-size="18" fill="#61756c">created from MQTT.</text>
+</g><g id="s-data" data-card="true" data-x="704" data-y="2156.6" data-w="504" data-h="393.15999999999997">
+<title>PostgreSQL-compatible data</title>
+<rect x="704" y="2156.6" width="504" height="393.15999999999997" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="705" y="2171.6" width="4" height="363.15999999999997" rx="2" fill="#247950"/>
+<text x="728" y="2193.6" font-size="23" fill="#18382e" font-weight="600">PostgreSQL-compatible data</text>
+<text x="728" y="2228.6" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">ACTUAL SCHEMA / 6 TABLES</text>
+<text x="728" y="2251.6" font-size="18" fill="#61756c">chargers; tariffs; payments; sessions;</text>
+<text x="728" y="2277.16" font-size="18" fill="#61756c">meter_readings; ocpp_messages.</text>
+<text x="728" y="2328.2799999999997" font-size="18" fill="#61756c">Successful request + reply and business</text>
+<text x="728" y="2353.8399999999997" font-size="18" fill="#61756c">writes commit together. Replay uses</text>
+<text x="728" y="2379.4" font-size="18" fill="#61756c">persisted responses; failures roll back and</text>
+<text x="728" y="2404.96" font-size="18" fill="#61756c">may be retried.</text>
+<text x="728" y="2456.08" font-size="18" fill="#61756c">Stored simulation payments are not bank</text>
+<text x="728" y="2481.64" font-size="18" fill="#61756c">authorisations, captures, receipts or</text>
+<text x="728" y="2507.2" font-size="18" fill="#61756c">refunds.</text>
+</g><g id="s-browser" data-card="true" data-x="1320" data-y="1090.04" data-w="504" data-h="316.48">
+<title>Read-only operator dashboard</title>
+<rect x="1320" y="1090.04" width="504" height="316.48" rx="14" fill="white" stroke="#316bb5" stroke-opacity=".32"/>
+<rect x="1321" y="1105.04" width="4" height="286.48" rx="2" fill="#316bb5"/>
+<text x="1344" y="1127.04" font-size="23" fill="#18382e" font-weight="600">Read-only operator dashboard</text>
+<text x="1344" y="1162.04" font-size="12" fill="#316bb5" font-weight="700" letter-spacing="1">BROWSER / OBSERVATION</text>
+<text x="1344" y="1185.04" font-size="18" fill="#61756c">http://localhost:3000</text>
+<text x="1344" y="1236.1599999999999" font-size="18" fill="#61756c">Next.js / React: charger status, active</text>
+<text x="1344" y="1261.72" font-size="18" fill="#61756c">sessions, energy, tariff and</text>
+<text x="1344" y="1287.28" font-size="18" fill="#61756c">latest-100-session simulated revenue.</text>
+<text x="1344" y="1338.3999999999999" font-size="18" fill="#61756c">No user login, guest checkout or browser</text>
+<text x="1344" y="1363.96" font-size="18" fill="#61756c">start/stop buttons in this version.</text>
+</g><g id="s-proxy" data-card="true" data-x="1320" data-y="1428.52" data-w="504" data-h="290.91999999999996">
+<title>Next.js server-side proxy</title>
+<rect x="1320" y="1428.52" width="504" height="290.91999999999996" rx="14" fill="white" stroke="#316bb5" stroke-opacity=".32"/>
+<rect x="1321" y="1443.52" width="4" height="260.91999999999996" rx="2" fill="#316bb5"/>
+<text x="1344" y="1465.52" font-size="23" fill="#18382e" font-weight="600">Next.js server-side proxy</text>
+<text x="1344" y="1500.52" font-size="12" fill="#316bb5" font-weight="700" letter-spacing="1">HTTP POLLING / EVERY 5 SECONDS</text>
+<text x="1344" y="1523.52" font-size="18" fill="#61756c">Browser GET /api/platform/overview → server</text>
+<text x="1344" y="1549.08" font-size="18" fill="#61756c">GET /api/overview. Server forwards</text>
+<text x="1344" y="1574.6399999999999" font-size="18" fill="#61756c">X-API-Key; browser does not receive the key.</text>
+<text x="1344" y="1625.76" font-size="18" fill="#61756c">Only overview is allowlisted. Backend</text>
+<text x="1344" y="1651.32" font-size="18" fill="#61756c">failures become HTTP 503; existing snapshots</text>
+<text x="1344" y="1676.8799999999999" font-size="18" fill="#61756c">remain visible and polling recovers.</text>
+</g><g id="s-health" data-card="true" data-x="1320" data-y="1741.44" data-w="504" data-h="316.48">
+<title>Availability &amp; freshness</title>
+<rect x="1320" y="1741.44" width="504" height="316.48" rx="14" fill="white" stroke="#316bb5" stroke-opacity=".32"/>
+<rect x="1321" y="1756.44" width="4" height="286.48" rx="2" fill="#316bb5"/>
+<text x="1344" y="1778.44" font-size="23" fill="#18382e" font-weight="600">Availability &amp; freshness</text>
+<text x="1344" y="1813.44" font-size="12" fill="#316bb5" font-weight="700" letter-spacing="1">CURRENT SEMANTICS</text>
+<text x="1344" y="1836.44" font-size="18" fill="#61756c">GET /health checks database readiness.</text>
+<text x="1344" y="1862.0" font-size="18" fill="#61756c">Charger online if successful OCPP activity</text>
+<text x="1344" y="1887.56" font-size="18" fill="#61756c">was within 180 seconds.</text>
+<text x="1344" y="1938.68" font-size="18" fill="#61756c">Power is displayed only for received</text>
+<text x="1344" y="1964.24" font-size="18" fill="#61756c">telemetry under 30 seconds old. MQTT /status</text>
+<text x="1344" y="1989.8" font-size="18" fill="#61756c">Last Will is not used for online</text>
+<text x="1344" y="2015.3600000000001" font-size="18" fill="#61756c">calculation.</text>
+</g><g id="s-observer" data-card="true" data-x="1320" data-y="2079.92" data-w="504" data-h="290.91999999999996">
+<title>Human or BDD observer</title>
+<rect x="1320" y="2079.92" width="504" height="290.91999999999996" rx="14" fill="white" stroke="#a66a19" stroke-opacity=".32"/>
+<rect x="1321" y="2094.92" width="4" height="260.91999999999996" rx="2" fill="#a66a19"/>
+<text x="1344" y="2116.92" font-size="23" fill="#18382e" font-weight="600">Human or BDD observer</text>
+<text x="1344" y="2151.92" font-size="12" fill="#a66a19" font-weight="700" letter-spacing="1">EVIDENCE / LIMITS</text>
+<text x="1344" y="2174.92" font-size="18" fill="#61756c">Developer sees the dashboard. Cucumber</text>
+<text x="1344" y="2200.48" font-size="18" fill="#61756c">drives HTTP/OCPP/MQTT; Playwright observes</text>
+<text x="1344" y="2226.04" font-size="18" fill="#61756c">the same UI.</text>
+<text x="1344" y="2277.16" font-size="18" fill="#61756c">A native PostgreSQL/Mosquitto Docker smoke</text>
+<text x="1344" y="2302.7200000000003" font-size="18" fill="#61756c">run remains unverified on this development</text>
+<text x="1344" y="2328.28" font-size="18" fill="#61756c">machine.</text>
+</g><text x="88" y="1058.04" font-size="15" fill="#247950" font-weight="700" text-anchor="start" letter-spacing="1.2">SCRIPTED STATION / TEST DRIVER</text><text x="704" y="1058.04" font-size="15" fill="#247950" font-weight="700" text-anchor="start" letter-spacing="1.2">ACTUAL BACKEND / DATA</text><text x="1320" y="1058.04" font-size="15" fill="#316bb5" font-weight="700" text-anchor="start" letter-spacing="1.2">ACTUAL WEB / OBSERVATION</text><text x="64" y="2641.7599999999998" font-size="15" fill="#247950" font-weight="700" text-anchor="start" letter-spacing="1">03</text><text x="117" y="2642.7599999999998" font-size="30" fill="#18382e" font-weight="600" text-anchor="start" letter-spacing="0">Three ways the same application is exercised</text><text x="117" y="2674.7599999999998" font-size="18" fill="#61756c" font-weight="400" text-anchor="start" letter-spacing="0">The native database adapter and the embedded preview/test adapters share the platform SQL contract; their operational guarantees differ.</text><g id="s-compose" data-card="true" data-x="64.0" data-y="2705.7599999999998" data-w="581.3333333333334" data-h="342.03999999999996">
+<title>Supplied local Docker route</title>
+<rect x="64.0" y="2705.7599999999998" width="581.3333333333334" height="342.03999999999996" rx="14" fill="white" stroke="#a66a19" stroke-opacity=".32"/>
+<rect x="65.0" y="2720.7599999999998" width="4" height="312.03999999999996" rx="2" fill="#a66a19"/>
+<text x="88.0" y="2742.7599999999998" font-size="23" fill="#18382e" font-weight="600">Supplied local Docker route</text>
+<text x="88.0" y="2777.7599999999998" font-size="12" fill="#a66a19" font-weight="700" letter-spacing="1">CONFIGURED / NATIVE STACK</text>
+<text x="88.0" y="2800.7599999999998" font-size="18" fill="#61756c">docker compose up -d --wait</text>
+<text x="88.0" y="2851.8799999999997" font-size="18" fill="#61756c">PostgreSQL 17 + persistent volume on :5432;</text>
+<text x="88.0" y="2877.4399999999996" font-size="18" fill="#61756c">Mosquitto 2 on :1883. npm run dev:backend and npm</text>
+<text x="88.0" y="2902.9999999999995" font-size="18" fill="#61756c">run dev:web start app services.</text>
+<text x="88.0" y="2954.12" font-size="18" fill="#61756c">Configuration supplied; Docker was not installed</text>
+<text x="88.0" y="2979.68" font-size="18" fill="#61756c">here, so this native stack has not been</text>
+<text x="88.0" y="3005.24" font-size="18" fill="#61756c">smoke-tested.</text>
+</g><g id="s-preview" data-card="true" data-x="669.3333333333334" data-y="2705.7599999999998" data-w="581.3333333333334" data-h="265.36">
+<title>Current embedded preview</title>
+<rect x="669.3333333333334" y="2705.7599999999998" width="581.3333333333334" height="265.36" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="670.3333333333334" y="2720.7599999999998" width="4" height="235.36" rx="2" fill="#247950"/>
+<text x="693.3333333333334" y="2742.7599999999998" font-size="23" fill="#18382e" font-weight="600">Current embedded preview</text>
+<text x="693.3333333333334" y="2777.7599999999998" font-size="12" fill="#247950" font-weight="700" letter-spacing="1">LOCAL PREVIEW / NO DOCKER</text>
+<text x="693.3333333333334" y="2800.7599999999998" font-size="18" fill="#61756c">PGlite in-memory PostgreSQL engine + Aedes broker;</text>
+<text x="693.3333333333334" y="2826.3199999999997" font-size="18" fill="#61756c">actual NestJS backend + actual Next.js UI.</text>
+<text x="693.3333333333334" y="2877.4399999999996" font-size="18" fill="#61756c">The launched preview used a temporary /tmp</text>
+<text x="693.3333333333334" y="2902.9999999999995" font-size="18" fill="#61756c">launcher. Data resets when it stops; this is not a</text>
+<text x="693.3333333333334" y="2928.56" font-size="18" fill="#61756c">versioned production launcher.</text>
+</g><g id="s-e2e" data-card="true" data-x="1274.6666666666667" data-y="2705.7599999999998" data-w="581.3333333333334" data-h="342.03999999999996">
+<title>Isolated automated E2E route</title>
+<rect x="1274.6666666666667" y="2705.7599999999998" width="581.3333333333334" height="342.03999999999996" rx="14" fill="white" stroke="#7960a4" stroke-opacity=".32"/>
+<rect x="1275.6666666666667" y="2720.7599999999998" width="4" height="312.03999999999996" rx="2" fill="#7960a4"/>
+<text x="1298.6666666666667" y="2742.7599999999998" font-size="23" fill="#18382e" font-weight="600">Isolated automated E2E route</text>
+<text x="1298.6666666666667" y="2777.7599999999998" font-size="12" fill="#7960a4" font-weight="700" letter-spacing="1">AUTOMATED / REPEATABLE</text>
+<text x="1298.6666666666667" y="2800.7599999999998" font-size="18" fill="#61756c">e2e/ uses its own PGlite, Aedes and NestJS on</text>
+<text x="1298.6666666666667" y="2826.3199999999997" font-size="18" fill="#61756c">ephemeral ports; isolated Next.js production copy.</text>
+<text x="1298.6666666666667" y="2877.4399999999996" font-size="18" fill="#61756c">Cucumber Gherkin + Playwright Chromium/Chrome.</text>
+<text x="1298.6666666666667" y="2902.9999999999995" font-size="18" fill="#61756c">Per-scenario reset; no changes to the preview</text>
+<text x="1298.6666666666667" y="2928.56" font-size="18" fill="#61756c">database.</text>
+<text x="1298.6666666666667" y="2979.68" font-size="18" fill="#61756c">127 scenarios / 671 steps passed when diagrams were</text>
+<text x="1298.6666666666667" y="3005.24" font-size="18" fill="#61756c">authored.</text>
+</g><text x="64" y="3101.7999999999997" font-size="15" fill="#247950" font-weight="700" text-anchor="start" letter-spacing="1">04</text><text x="117" y="3102.7999999999997" font-size="30" fill="#18382e" font-weight="600" text-anchor="start" letter-spacing="0">Implemented exception and recovery flows</text><text x="117" y="3134.7999999999997" font-size="18" fill="#61756c" font-weight="400" text-anchor="start" letter-spacing="0">These are the current product behaviours and test boundaries, rather than the full target hardware/payment recovery design.</text><g id="s-errors" data-card="true" data-x="64.0" data-y="3165.7999999999997" data-w="581.3333333333334" data-h="264.91999999999996">
+<title>Refuse invalid requests</title>
+<rect x="64.0" y="3165.7999999999997" width="581.3333333333334" height="264.91999999999996" rx="14" fill="white" stroke="#b44f45" stroke-opacity=".32"/>
+<rect x="65.0" y="3180.7999999999997" width="4" height="234.91999999999996" rx="2" fill="#b44f45"/>
+<text x="88.0" y="3202.7999999999997" font-size="23" fill="#18382e" font-weight="600">Refuse invalid requests</text>
+<text x="88.0" y="3234.7999999999997" font-size="18" fill="#61756c">HTTP: missing / wrong key → 401; invalid body /</text>
+<text x="88.0" y="3260.3599999999997" font-size="18" fill="#61756c">idempotency key → 400; unknown, stale, unavailable</text>
+<text x="88.0" y="3285.9199999999996" font-size="18" fill="#61756c">or allocated station → 409.</text>
+<text x="88.0" y="3337.0399999999995" font-size="18" fill="#61756c">OCPP: unsupported action or malformed payload →</text>
+<text x="88.0" y="3362.6" font-size="18" fill="#61756c">CALLERROR. Invalid credentials/protocol → 401;</text>
+<text x="88.0" y="3388.16" font-size="18" fill="#61756c">second live socket → 409.</text>
+</g><g id="s-integrity" data-card="true" data-x="669.3333333333334" data-y="3165.7999999999997" data-w="581.3333333333334" data-h="264.91999999999996">
+<title>Protect energy &amp; settlement</title>
+<rect x="669.3333333333334" y="3165.7999999999997" width="581.3333333333334" height="264.91999999999996" rx="14" fill="white" stroke="#247950" stroke-opacity=".32"/>
+<rect x="670.3333333333334" y="3180.7999999999997" width="4" height="234.91999999999996" rx="2" fill="#247950"/>
+<text x="693.3333333333334" y="3202.7999999999997" font-size="23" fill="#18382e" font-weight="600">Protect energy &amp; settlement</text>
+<text x="693.3333333333334" y="3234.7999999999997" font-size="18" fill="#61756c">Bad / decreasing / stale / phase-only / conflicting</text>
+<text x="693.3333333333334" y="3260.3599999999997" font-size="18" fill="#61756c">meter readings are rejected. Failed meter batches</text>
+<text x="693.3333333333334" y="3285.9199999999996" font-size="18" fill="#61756c">roll back.</text>
+<text x="693.3333333333334" y="3337.0399999999995" font-size="18" fill="#61756c">Same successful OCPP ID + same payload replays</text>
+<text x="693.3333333333334" y="3362.6" font-size="18" fill="#61756c">once. Changed payload under that ID is rejected;</text>
+<text x="693.3333333333334" y="3388.16" font-size="18" fill="#61756c">tariff changes do not reprice an agreed session.</text>
+</g><g id="s-failure" data-card="true" data-x="1274.6666666666667" data-y="3165.7999999999997" data-w="581.3333333333334" data-h="264.91999999999996">
+<title>Expose failures &amp; retry safely</title>
+<rect x="1274.6666666666667" y="3165.7999999999997" width="581.3333333333334" height="264.91999999999996" rx="14" fill="white" stroke="#b44f45" stroke-opacity=".32"/>
+<rect x="1275.6666666666667" y="3180.7999999999997" width="4" height="234.91999999999996" rx="2" fill="#b44f45"/>
+<text x="1298.6666666666667" y="3202.7999999999997" font-size="23" fill="#18382e" font-weight="600">Expose failures &amp; retry safely</text>
+<text x="1298.6666666666667" y="3234.7999999999997" font-size="18" fill="#61756c">Cost above hold → requires_review, with no captured</text>
+<text x="1298.6666666666667" y="3260.3599999999997" font-size="18" fill="#61756c">amount. Unused expired holds release lazily; active</text>
+<text x="1298.6666666666667" y="3285.9199999999996" font-size="18" fill="#61756c">sessions remain reserved.</text>
+<text x="1298.6666666666667" y="3337.0399999999995" font-size="18" fill="#61756c">Reconnect/backend restart retains DB state while</text>
+<text x="1298.6666666666667" y="3362.6" font-size="18" fill="#61756c">the database lives. An injected SQL failure rolls</text>
+<text x="1298.6666666666667" y="3388.16" font-size="18" fill="#61756c">back; failed CALL may retry.</text>
+</g><g id="s-mqtt-ignore" data-card="true" data-x="64.0" data-y="3454.72" data-w="581.3333333333334" data-h="162.68">
+<title>Ignore bad diagnostics</title>
+<rect x="64.0" y="3454.72" width="581.3333333333334" height="162.68" rx="14" fill="white" stroke="#316bb5" stroke-opacity=".32"/>
+<rect x="65.0" y="3469.72" width="4" height="132.68" rx="2" fill="#316bb5"/>
+<text x="88.0" y="3491.72" font-size="23" fill="#18382e" font-weight="600">Ignore bad diagnostics</text>
+<text x="88.0" y="3523.72" font-size="18" fill="#61756c">Invalid JSON, oversized payload, incorrect</text>
+<text x="88.0" y="3549.2799999999997" font-size="18" fill="#61756c">station/topic or invalid values are ignored.</text>
+<text x="88.0" y="3574.8399999999997" font-size="18" fill="#61756c">Diagnostics cannot create sessions or bill energy.</text>
+</g><g id="s-web-error" data-card="true" data-x="669.3333333333334" data-y="3454.72" data-w="581.3333333333334" data-h="188.24">
+<title>Explain dashboard outage</title>
+<rect x="669.3333333333334" y="3454.72" width="581.3333333333334" height="188.24" rx="14" fill="white" stroke="#316bb5" stroke-opacity=".32"/>
+<rect x="670.3333333333334" y="3469.72" width="4" height="158.24" rx="2" fill="#316bb5"/>
+<text x="693.3333333333334" y="3491.72" font-size="23" fill="#18382e" font-weight="600">Explain dashboard outage</text>
+<text x="693.3333333333334" y="3523.72" font-size="18" fill="#61756c">Initial backend outage shows an error. Later</text>
+<text x="693.3333333333334" y="3549.2799999999997" font-size="18" fill="#61756c">failure preserves the last successful snapshot.</text>
+<text x="693.3333333333334" y="3574.8399999999997" font-size="18" fill="#61756c">Five-second polling clears the error after</text>
+<text x="693.3333333333334" y="3600.3999999999996" font-size="18" fill="#61756c">recovery.</text>
+</g><g id="s-evidence" data-card="true" data-x="1274.6666666666667" data-y="3454.72" data-w="581.3333333333334" data-h="264.91999999999996">
+<title>Runnable checks / artifacts</title>
+<rect x="1274.6666666666667" y="3454.72" width="581.3333333333334" height="264.91999999999996" rx="14" fill="white" stroke="#7960a4" stroke-opacity=".32"/>
+<rect x="1275.6666666666667" y="3469.72" width="4" height="234.91999999999996" rx="2" fill="#7960a4"/>
+<text x="1298.6666666666667" y="3491.72" font-size="23" fill="#18382e" font-weight="600">Runnable checks / artifacts</text>
+<text x="1298.6666666666667" y="3523.72" font-size="18" fill="#61756c">npm test: backend integration tests. npm run</text>
+<text x="1298.6666666666667" y="3549.2799999999997" font-size="18" fill="#61756c">test:e2e:api: service/protocol scenarios.</text>
+<text x="1298.6666666666667" y="3600.3999999999996" font-size="18" fill="#61756c">npm run test:e2e:headed -- --tags @demo: visible</text>
+<text x="1298.6666666666667" y="3625.9599999999996" font-size="18" fill="#61756c">charging flow. HTML/JSON, screenshots and</text>
+<text x="1298.6666666666667" y="3651.52" font-size="18" fill="#61756c">Playwright traces under e2e/artifacts. GitHub</text>
+<text x="1298.6666666666667" y="3677.08" font-size="18" fill="#61756c">Actions builds/tests and uploads artifacts.</text>
+</g><text x="64" y="3773.64" font-size="15" fill="#247950" font-weight="700" text-anchor="start" letter-spacing="1">05</text><text x="117" y="3774.64" font-size="30" fill="#18382e" font-weight="600" text-anchor="start" letter-spacing="0">Roadmap components outside this simulation</text><text x="117" y="3806.64" font-size="18" fill="#61756c" font-weight="400" text-anchor="start" letter-spacing="0">Dashed cards are the full live-system component families to add or evaluate. They are deliberately absent from the current running path.</text><g id="s-planned-hardware" data-card="true" data-x="64.0" data-y="3837.64" data-w="581.3333333333334" data-h="367.6">
+<title>Physical EVSE &amp; electrical components</title>
+<rect x="64.0" y="3837.64" width="581.3333333333334" height="367.6" rx="14" fill="white" stroke="#a66a19" stroke-opacity=".32" stroke-dasharray="7 5"/>
+<rect x="65.0" y="3852.64" width="4" height="337.6" rx="2" fill="#a66a19"/>
+<text x="88.0" y="3874.64" font-size="23" fill="#18382e" font-weight="600">Physical EVSE &amp; electrical components</text>
+<text x="88.0" y="3909.64" font-size="12" fill="#a66a19" font-weight="700" letter-spacing="1">ROADMAP §§1–5 · NOT IMPLEMENTED</text>
+<text x="88.0" y="3932.64" font-size="18" fill="#61756c">Real EV; Type 2 socket; EVSE controller; ESP32;</text>
+<text x="88.0" y="3958.2" font-size="18" fill="#61756c">contactor; meter; RCD / RDC-DD; temperature</text>
+<text x="88.0" y="3983.7599999999998" font-size="18" fill="#61756c">sensors.</text>
+<text x="88.0" y="4034.8799999999997" font-size="18" fill="#61756c">RFID reader; contactless terminal; display / LED;</text>
+<text x="88.0" y="4060.44" font-size="18" fill="#61756c">Ethernet module; Wi-Fi / 4G modem; enclosure; surge</text>
+<text x="88.0" y="4086.0" font-size="18" fill="#61756c">protection.</text>
+<text x="88.0" y="4137.12" font-size="18" fill="#61756c">IEC 61851 / IEC 62196; CP, PP, PWM, locking,</text>
+<text x="88.0" y="4162.68" font-size="18" fill="#61756c">feedback, earth-fault checks; Modbus RTU/TCP.</text>
+</g><g id="s-planned-embedded" data-card="true" data-x="669.3333333333334" data-y="3837.64" data-w="581.3333333333334" data-h="342.03999999999996">
+<title>Embedded stack &amp; device recovery</title>
+<rect x="669.3333333333334" y="3837.64" width="581.3333333333334" height="342.03999999999996" rx="14" fill="white" stroke="#a66a19" stroke-opacity=".32" stroke-dasharray="7 5"/>
+<rect x="670.3333333333334" y="3852.64" width="4" height="312.03999999999996" rx="2" fill="#a66a19"/>
+<text x="693.3333333333334" y="3874.64" font-size="23" fill="#18382e" font-weight="600">Embedded stack &amp; device recovery</text>
+<text x="693.3333333333334" y="3909.64" font-size="12" fill="#a66a19" font-weight="700" letter-spacing="1">ROADMAP §§4–5 · NOT IMPLEMENTED</text>
+<text x="693.3333333333334" y="3932.64" font-size="18" fill="#61756c">OpenEVSE / emonEVSE, RAPI; C/C++, FreeRTOS, ESP-IDF</text>
+<text x="693.3333333333334" y="3958.2" font-size="18" fill="#61756c">/ Arduino, PlatformIO, Ubuntu / VS Code.</text>
+<text x="693.3333333333334" y="4009.3199999999997" font-size="18" fill="#61756c">UART, SPI, I2C, RS485; NVS / LittleFS;</text>
+<text x="693.3333333333334" y="4034.8799999999997" font-size="18" fill="#61756c">provisioning, watchdog, offline transaction</text>
+<text x="693.3333333333334" y="4060.44" font-size="18" fill="#61756c">storage; signed OTA / rollback.</text>
+<text x="693.3333333333334" y="4111.5599999999995" font-size="18" fill="#61756c">MicroOcpp and EVerest are evaluation options.</text>
+<text x="693.3333333333334" y="4137.12" font-size="18" fill="#61756c">Review firmware licensing before reuse.</text>
+</g><g id="s-planned-user" data-card="true" data-x="1274.6666666666667" data-y="3837.64" data-w="581.3333333333334" data-h="367.6">
+<title>Driver apps &amp; real commerce</title>
+<rect x="1274.6666666666667" y="3837.64" width="581.3333333333334" height="367.6" rx="14" fill="white" stroke="#a66a19" stroke-opacity=".32" stroke-dasharray="7 5"/>
+<rect x="1275.6666666666667" y="3852.64" width="4" height="337.6" rx="2" fill="#a66a19"/>
+<text x="1298.6666666666667" y="3874.64" font-size="23" fill="#18382e" font-weight="600">Driver apps &amp; real commerce</text>
+<text x="1298.6666666666667" y="3909.64" font-size="12" fill="#a66a19" font-weight="700" letter-spacing="1">ROADMAP §§6, 9–11 · NOT IMPLEMENTED</text>
+<text x="1298.6666666666667" y="3932.64" font-size="18" fill="#61756c">Next.js guest charging / QR / ad-hoc checkout;</text>
+<text x="1298.6666666666667" y="3958.2" font-size="18" fill="#61756c">Flutter / Dart Android/iOS map, session control,</text>
+<text x="1298.6666666666667" y="3983.7599999999998" font-size="18" fill="#61756c">receipts and history.</text>
+<text x="1298.6666666666667" y="4034.8799999999997" font-size="18" fill="#61756c">Hosted gateway and unattended terminal provider;</text>
+<text x="1298.6666666666667" y="4060.44" font-size="18" fill="#61756c">card holds, webhooks, capture/release, VAT, refunds</text>
+<text x="1298.6666666666667" y="4086.0" font-size="18" fill="#61756c">and reconciliation.</text>
+<text x="1298.6666666666667" y="4137.12" font-size="18" fill="#61756c">OCPI 2.2.1, roaming partners, tokens, locations,</text>
+<text x="1298.6666666666667" y="4162.68" font-size="18" fill="#61756c">sessions, tariffs and CDRs.</text>
+</g><g id="s-planned-modules" data-card="true" data-x="64.0" data-y="4229.24" data-w="581.3333333333334" data-h="367.6">
+<title>Full CSMS &amp; data model</title>
+<rect x="64.0" y="4229.24" width="581.3333333333334" height="367.6" rx="14" fill="white" stroke="#a66a19" stroke-opacity=".32" stroke-dasharray="7 5"/>
+<rect x="65.0" y="4244.24" width="4" height="337.6" rx="2" fill="#a66a19"/>
+<text x="88.0" y="4266.24" font-size="23" fill="#18382e" font-weight="600">Full CSMS &amp; data model</text>
+<text x="88.0" y="4301.24" font-size="12" fill="#a66a19" font-weight="700" letter-spacing="1">BASIC SESSION/TARIFF/TELEMETRY SUBSET EXISTS</text>
+<text x="88.0" y="4324.24" font-size="18" fill="#61756c">Device</text>
+<text x="88.0" y="4349.8" font-size="18" fill="#61756c">provisioning/certificates/configuration/firmware;</text>
+<text x="88.0" y="4375.36" font-size="18" fill="#61756c">remote control/reconciliation; multi-site</text>
+<text x="88.0" y="4400.92" font-size="18" fill="#61756c">availability; customer/operator RBAC; roaming;</text>
+<text x="88.0" y="4426.48" font-size="18" fill="#61756c">advanced monitoring and commercial settlements.</text>
+<text x="88.0" y="4477.599999999999" font-size="18" fill="#61756c">Organisations, sites, separate connectors, customer</text>
+<text x="88.0" y="4503.16" font-size="18" fill="#61756c">tokens, payment/CDRs; certificates, config,</text>
+<text x="88.0" y="4528.719999999999" font-size="18" fill="#61756c">firmware, audit, faults, partners and</text>
+<text x="88.0" y="4554.28" font-size="18" fill="#61756c">reconciliation records.</text>
+</g><g id="s-planned-operations" data-card="true" data-x="669.3333333333334" data-y="4229.24" data-w="581.3333333333334" data-h="367.6">
+<title>Production infrastructure &amp; identity</title>
+<rect x="669.3333333333334" y="4229.24" width="581.3333333333334" height="367.6" rx="14" fill="white" stroke="#a66a19" stroke-opacity=".32" stroke-dasharray="7 5"/>
+<rect x="670.3333333333334" y="4244.24" width="4" height="337.6" rx="2" fill="#a66a19"/>
+<text x="693.3333333333334" y="4266.24" font-size="23" fill="#18382e" font-weight="600">Production infrastructure &amp; identity</text>
+<text x="693.3333333333334" y="4301.24" font-size="12" fill="#a66a19" font-weight="700" letter-spacing="1">ROADMAP §§6, 8, 14–15</text>
+<text x="693.3333333333334" y="4324.24" font-size="18" fill="#61756c">PostgreSQL + PostGIS, Redis, EMQX/Mosquitto</text>
+<text x="693.3333333333334" y="4349.8" font-size="18" fill="#61756c">production setup; Keycloak or managed identity.</text>
+<text x="693.3333333333334" y="4400.92" font-size="18" fill="#61756c">WSS/TLS, device credentials/certificates, MQTT</text>
+<text x="693.3333333333334" y="4426.48" font-size="18" fill="#61756c">ACLs, tenant isolation and operator login.</text>
+<text x="693.3333333333334" y="4452.04" font-size="18" fill="#61756c">AWS/Azure, Ubuntu, Docker, Terraform,</text>
+<text x="693.3333333333334" y="4477.599999999999" font-size="18" fill="#61756c">Prometheus/Grafana.</text>
+<text x="693.3333333333334" y="4528.719999999999" font-size="18" fill="#61756c">Docker configuration and GitHub Actions exist; the</text>
+<text x="693.3333333333334" y="4554.28" font-size="18" fill="#61756c">production stack is not deployed.</text>
+</g><g id="s-planned-protocol" data-card="true" data-x="1274.6666666666667" data-y="4229.24" data-w="581.3333333333334" data-h="316.48">
+<title>Remote commands / future versions</title>
+<rect x="1274.6666666666667" y="4229.24" width="581.3333333333334" height="316.48" rx="14" fill="white" stroke="#a66a19" stroke-opacity=".32" stroke-dasharray="7 5"/>
+<rect x="1275.6666666666667" y="4244.24" width="4" height="286.48" rx="2" fill="#a66a19"/>
+<text x="1298.6666666666667" y="4266.24" font-size="23" fill="#18382e" font-weight="600">Remote commands / future versions</text>
+<text x="1298.6666666666667" y="4301.24" font-size="12" fill="#a66a19" font-weight="700" letter-spacing="1">CURRENT GATEWAY RECEIVES 7 ACTIONS ONLY</text>
+<text x="1298.6666666666667" y="4324.24" font-size="18" fill="#61756c">RemoteStartTransaction; RemoteStopTransaction;</text>
+<text x="1298.6666666666667" y="4349.8" font-size="18" fill="#61756c">Reset; ChangeConfiguration; UpdateFirmware;</text>
+<text x="1298.6666666666667" y="4375.36" font-size="18" fill="#61756c">SetChargingProfile; GetDiagnostics;</text>
+<text x="1298.6666666666667" y="4400.92" font-size="18" fill="#61756c">UnlockConnector.</text>
+<text x="1298.6666666666667" y="4452.04" font-size="18" fill="#61756c">OCPP 2.0.1, ISO 15118 / Plug &amp; Charge and Go</text>
+<text x="1298.6666666666667" y="4477.599999999999" font-size="18" fill="#61756c">services are later/evaluation options. SteVe,</text>
+<text x="1298.6666666666667" y="4503.16" font-size="18" fill="#61756c">CitrineOS and Ballerina remain reuse candidates.</text>
+</g><g id="s-planned-quality" data-card="true" data-x="64.0" data-y="4620.84" data-w="581.3333333333334" data-h="367.6">
+<title>Additional assurance tools</title>
+<rect x="64.0" y="4620.84" width="581.3333333333334" height="367.6" rx="14" fill="white" stroke="#a66a19" stroke-opacity=".32" stroke-dasharray="7 5"/>
+<rect x="65.0" y="4635.84" width="4" height="337.6" rx="2" fill="#a66a19"/>
+<text x="88.0" y="4657.84" font-size="23" fill="#18382e" font-weight="600">Additional assurance tools</text>
+<text x="88.0" y="4692.84" font-size="12" fill="#a66a19" font-weight="700" letter-spacing="1">ROADMAP §14 · FOLLOW-ON COVERAGE</text>
+<text x="88.0" y="4715.84" font-size="18" fill="#61756c">Unity/PlatformIO; EVSE equipment, Python/pytest,</text>
+<text x="88.0" y="4741.400000000001" font-size="18" fill="#61756c">OCA tooling, Paho/MQTT Explorer; Postman; Pact/JSON</text>
+<text x="88.0" y="4766.96" font-size="18" fill="#61756c">Schema.</text>
+<text x="88.0" y="4818.08" font-size="18" fill="#61756c">Flutter integration_test / Patrol; k6/Gatling;</text>
+<text x="88.0" y="4843.64" font-size="18" fill="#61756c">Toxiproxy/Linux netem; OWASP ZAP/Trivy; Allure.</text>
+<text x="88.0" y="4894.76" font-size="18" fill="#61756c">Current suite uses Node tests, Cucumber, Playwright</text>
+<text x="88.0" y="4920.32" font-size="18" fill="#61756c">and GitHub Actions. No hardware-in-loop or real-EV</text>
+<text x="88.0" y="4945.88" font-size="18" fill="#61756c">qualification.</text>
+</g><g id="s-planned-launch" data-card="true" data-x="669.3333333333334" data-y="4620.84" data-w="581.3333333333334" data-h="393.15999999999997">
+<title>Compliance &amp; operational service</title>
+<rect x="669.3333333333334" y="4620.84" width="581.3333333333334" height="393.15999999999997" rx="14" fill="white" stroke="#a66a19" stroke-opacity=".32" stroke-dasharray="7 5"/>
+<rect x="670.3333333333334" y="4635.84" width="4" height="363.15999999999997" rx="2" fill="#a66a19"/>
+<text x="693.3333333333334" y="4657.84" font-size="23" fill="#18382e" font-weight="600">Compliance &amp; operational service</text>
+<text x="693.3333333333334" y="4692.84" font-size="12" fill="#a66a19" font-weight="700" letter-spacing="1">ROADMAP §§3, 13–16</text>
+<text x="693.3333333333334" y="4715.84" font-size="18" fill="#61756c">UK regulations / EU AFIR;</text>
+<text x="693.3333333333334" y="4741.400000000001" font-size="18" fill="#61756c">price/payment/roaming/public-data requirements and</text>
+<text x="693.3333333333334" y="4766.96" font-size="18" fill="#61756c">support helpline.</text>
+<text x="693.3333333333334" y="4818.08" font-size="18" fill="#61756c">CE / applicable LVD, EMC, RED; GDPR/payment</text>
+<text x="693.3333333333334" y="4843.64" font-size="18" fill="#61756c">security; MID/Eichrecht as applicable. Electrical</text>
+<text x="693.3333333333334" y="4869.2" font-size="18" fill="#61756c">specialist, lab, physical installation and</text>
+<text x="693.3333333333334" y="4894.76" font-size="18" fill="#61756c">operational support.</text>
+<text x="693.3333333333334" y="4945.88" font-size="18" fill="#61756c">The simulation is not a certified public charge</text>
+<text x="693.3333333333334" y="4971.4400000000005" font-size="18" fill="#61756c">point.</text>
+</g><g id="s-planned-decisions" data-card="true" data-x="1274.6666666666667" data-y="4620.84" data-w="581.3333333333334" data-h="316.48">
+<title>Commercial / delivery decisions</title>
+<rect x="1274.6666666666667" y="4620.84" width="581.3333333333334" height="316.48" rx="14" fill="white" stroke="#a66a19" stroke-opacity=".32" stroke-dasharray="7 5"/>
+<rect x="1275.6666666666667" y="4635.84" width="4" height="286.48" rx="2" fill="#a66a19"/>
+<text x="1298.6666666666667" y="4657.84" font-size="23" fill="#18382e" font-weight="600">Commercial / delivery decisions</text>
+<text x="1298.6666666666667" y="4692.84" font-size="12" fill="#a66a19" font-weight="700" letter-spacing="1">ROADMAP §§13, 16, 19–20</text>
+<text x="1298.6666666666667" y="4715.84" font-size="18" fill="#61756c">Power rating, hardware strategy,</text>
+<text x="1298.6666666666667" y="4741.400000000001" font-size="18" fill="#61756c">pilot/certification deliverable, station scale,</text>
+<text x="1298.6666666666667" y="4766.96" font-size="18" fill="#61756c">markets, budget, team and business model remain</text>
+<text x="1298.6666666666667" y="4792.52" font-size="18" fill="#61756c">open.</text>
+<text x="1298.6666666666667" y="4843.64" font-size="18" fill="#61756c">Parallel hardware, embedded, backend, web/mobile,</text>
+<text x="1298.6666666666667" y="4869.2" font-size="18" fill="#61756c">DevOps, QA, product and compliance workstreams are</text>
+<text x="1298.6666666666667" y="4894.76" font-size="18" fill="#61756c">needed for the controlled-pilot plan.</text>
+</g><text x="64" y="5094.0" font-size="16" fill="#61756c" font-weight="400" text-anchor="start" letter-spacing="0">Implementation snapshot • Scripted energy and simulated payments • Live target is shown separately in real-time-flow.svg</text><text x="1856" y="5094.0" font-size="15" fill="#61756c" font-weight="400" text-anchor="end" letter-spacing="0">Source: EV-Charging-Platform-Development-Roadmap.md</text></g>
+</svg>

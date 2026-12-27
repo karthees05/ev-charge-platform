@@ -1,0 +1,9 @@
+node_modules/
+.next/
+dist/
+package-lock.json
+**/next-env.d.ts
+EV-Charging-Platform-Development-Roadmap.md
+
+e2e/artifacts/
+e2e/.runtime/
