@@ -127,6 +127,12 @@ For a Docker-free demo, run `npm run dev:preview` and `npm run dev:web`, then op
 
 ## Real kiosk and production readiness tracker
 
+### Software we can progress while hardware is deferred
+
+The [software delivery scope](docs/requirements/backlog.md#software-delivery-scope-while-hardware-is-deferred--30-december-2026) maps roadmap sections to ten open work packages: identity/access, session recovery, multi-site data, OCPP/MQTT resilience, payments, operator/guest web, required Flutter/Dart mobile, OCPI/roaming, reporting/monitoring, and deployment/testing. Development can use virtual chargers and local/mock services; selected-provider sandboxes and actual cloud/app distribution need credentials, accounts and product decisions. Physical/device integration remains unverified until exercised on the target equipment. No original requirement is removed or marked complete by deferring hardware.
+
+Recommended dependency order: **identity and session recovery → multi-site/protocol resilience → payment/customer web and Flutter → roaming/operations/deployment acceptance**, with tests and documentation maintained throughout. These are planned work packages, not additional functionality already implemented.
+
 The items below are **open work**, not delivered functionality. Use the stable IDs in issues and pull requests; check an item only after its acceptance criteria have been verified and link the evidence beside it. Assign an owner and target milestone when scheduling work. Items marked **P0** block a public kiosk pilot; **P1** items need an explicit scope decision before rollout.
 
 ### Session recovery and simulation gaps

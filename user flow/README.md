@@ -17,6 +17,8 @@ Tooling maintenance: the backend and simulator TypeScript configurations now use
 
 Editor tooling also includes a workspace TypeScript SDK path/prompt and [diagnostic recovery instructions](../README.md#editor-typescript-diagnostics). These settings do not change the application or the flows shown here.
 
+Software scope update — 30 December 2026: [the software work-package plan](../docs/requirements/backlog.md#software-delivery-scope-while-hardware-is-deferred--30-december-2026) maps SW-01–SW-10 to the original roadmap and distinguishes local/simulated, provider-dependent and hardware-dependent acceptance. It proposes recovery/identity, multi-site/protocol, payment/customer/Flutter and roaming/operations phases. These are outstanding target flows, not new implemented paths. Physical EVSE, safety, payment terminals and device acceptance stay pending; the original roadmap and existing snapshot SVGs are not rewritten to imply those components are delivered.
+
 # EV charging user flows
 
 Two standalone SVGs connect the user journey to the components in [the development roadmap](../EV-Charging-Platform-Development-Roadmap.md). Both files contain selectable text, numbered steps, labelled component cards and directional arrows. They use no external fonts, images, JavaScript or network resources. Open an SVG in a browser or vector editor and zoom to inspect it; these are deliberately large diagrams so component names stay readable.
